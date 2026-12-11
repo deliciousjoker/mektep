@@ -1,0 +1,1 @@
+function e(){return typeof window<`u`&&!!window.Capacitor?.isNativePlatform?.()}function t(e){if(!e.startsWith(`/`)||e.startsWith(`//`))return e;let t=e.match(/^([^?#]*)(.*)$/),n=t[1],r=t[2];return(n.split(`/`).pop()??``).includes(`.`)?e:(n.replace(/\/+$/,``)||``)+`/index.html`+r}export{e as n,t};

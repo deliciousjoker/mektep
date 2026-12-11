@@ -1,0 +1,1 @@
+import{i as e,t}from"./progress.DDonRDBs.js";var n=t();document.querySelectorAll(`[data-cando]`).forEach(t=>{t.checked=!!n.cando[t.dataset.cando],t.addEventListener(`change`,()=>e(t.dataset.cando,t.checked))});

@@ -1,0 +1,19 @@
+{
+  "name": "مكتب — تعلّم التركية بالعربية",
+  "short_name": "مكتب",
+  "description": "تعلّم التركية من العربية: من الصفر إلى B2، مع النطق والمراجعة اليومية وتصريف الأفعال.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#efe6d8",
+  "theme_color": "#efe6d8",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

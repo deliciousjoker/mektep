@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/web.CUiKMIUD.js","_astro/dist.CgbWuuq4.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.DKNgp6uI.js";import{n as t}from"./dist.CgbWuuq4.js";var n=t(`App`,{web:()=>e(()=>import(`./web.CUiKMIUD.js`).then(e=>new e.AppWeb),__vite__mapDeps([0,1]))});export{n as App};
